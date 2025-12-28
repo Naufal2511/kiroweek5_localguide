@@ -1,0 +1,54 @@
+{
+  "restaurants": [
+    {
+      "name": "Saravana Bhavan",
+      "area": "Multiple locations",
+      "cuisine": "South Indian Vegetarian",
+      "specialties": ["Dosa", "Idli", "Filter Coffee"],
+      "price_range": "₹100-300",
+      "rating": 4.2,
+      "timings": "6:00 AM - 11:00 PM",
+      "famous_for": "Authentic South Indian breakfast"
+    },
+    {
+      "name": "Murugan Idli Shop",
+      "area": "Multiple locations",
+      "cuisine": "South Indian",
+      "specialties": ["Soft Idli", "Podi Idli", "Filter Coffee"],
+      "price_range": "₹50-200",
+      "rating": 4.3,
+      "timings": "6:30 AM - 10:30 PM",
+      "famous_for": "Softest idlis in Chennai"
+    },
+    {
+      "name": "Dakshin",
+      "area": "ITC Grand Chola",
+      "cuisine": "South Indian Fine Dining",
+      "specialties": ["Chettinad Cuisine", "Kerala Fish Curry"],
+      "price_range": "₹1500-3000",
+      "rating": 4.5,
+      "timings": "12:30 PM - 3:00 PM, 7:30 PM - 11:30 PM",
+      "famous_for": "Authentic regional South Indian cuisine"
+    },
+    {
+      "name": "Rayar's Mess",
+      "area": "Mylapore",
+      "cuisine": "Traditional Tamil",
+      "specialties": ["Meals", "Fish Curry", "Rasam"],
+      "price_range": "₹150-400",
+      "rating": 4.1,
+      "timings": "11:30 AM - 3:30 PM, 7:00 PM - 10:30 PM",
+      "famous_for": "Traditional Tamil meals"
+    },
+    {
+      "name": "Anjappar",
+      "area": "Multiple locations",
+      "cuisine": "Chettinad",
+      "specialties": ["Chicken Chettinad", "Mutton Biryani"],
+      "price_range": "₹300-800",
+      "rating": 4.0,
+      "timings": "11:00 AM - 11:00 PM",
+      "famous_for": "Spicy Chettinad cuisine"
+    }
+  ]
+}

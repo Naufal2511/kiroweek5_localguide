@@ -1,0 +1,70 @@
+{
+  "attractions": [
+    {
+      "name": "Marina Beach",
+      "category": "Beach",
+      "description": "World's second longest urban beach stretching 13km",
+      "location": "Marina Beach Road",
+      "timings": "24 hours (best at sunrise/sunset)",
+      "entry_fee": "Free",
+      "highlights": ["Evening walks", "Street food", "Lighthouse", "Aquarium"],
+      "transport": "Metro to LIC, Bus, Auto",
+      "best_time": "Early morning or evening"
+    },
+    {
+      "name": "Kapaleeshwarar Temple",
+      "category": "Temple",
+      "description": "Ancient Shiva temple showcasing Dravidian architecture",
+      "location": "Mylapore",
+      "timings": "5:30 AM - 12:00 PM, 4:00 PM - 9:00 PM",
+      "entry_fee": "Free",
+      "highlights": ["Dravidian architecture", "Religious significance", "Cultural events"],
+      "transport": "Bus to Mylapore, Auto",
+      "best_time": "Early morning or evening"
+    },
+    {
+      "name": "Fort St. George",
+      "category": "Historical",
+      "description": "First British fortress in India, now houses a museum",
+      "location": "George Town",
+      "timings": "10:00 AM - 5:00 PM (Closed on Fridays)",
+      "entry_fee": "₹15 for Indians, ₹200 for foreigners",
+      "highlights": ["Colonial history", "Museum", "St. Mary's Church"],
+      "transport": "Metro to High Court, Bus",
+      "best_time": "Morning hours"
+    },
+    {
+      "name": "Government Museum",
+      "category": "Museum",
+      "description": "Second oldest museum in India with rich collections",
+      "location": "Egmore",
+      "timings": "9:30 AM - 5:00 PM (Closed on Fridays)",
+      "entry_fee": "₹15 for Indians, ₹250 for foreigners",
+      "highlights": ["Bronze gallery", "Natural history", "Art collections"],
+      "transport": "Metro to Egmore, Bus",
+      "best_time": "Morning to afternoon"
+    },
+    {
+      "name": "Elliot's Beach",
+      "category": "Beach",
+      "description": "Cleaner and quieter alternative to Marina Beach",
+      "location": "Besant Nagar",
+      "timings": "24 hours",
+      "entry_fee": "Free",
+      "highlights": ["Clean beach", "Cafes nearby", "Karl Schmidt Memorial"],
+      "transport": "Bus to Besant Nagar, Auto",
+      "best_time": "Evening"
+    },
+    {
+      "name": "Express Avenue Mall",
+      "category": "Shopping",
+      "description": "Large shopping mall with entertainment options",
+      "location": "Royapettah",
+      "timings": "10:00 AM - 10:00 PM",
+      "entry_fee": "Free",
+      "highlights": ["Shopping", "Food court", "Cinema", "Gaming zone"],
+      "transport": "Metro to Egmore, Bus",
+      "best_time": "Afternoon to evening"
+    }
+  ]
+}
